@@ -1,4 +1,4 @@
 name: sbank-documentation
 title: SBank Project
-version: '1.0'
+version: '1.0.0'
 start_page: ROOT:index.adoc
