@@ -1,0 +1,61 @@
+= Meet the Team
+:page-title: Meet the Team
+:page-nav-title: Team
+
+Meet the members of the Adesso Banking Team.
+
+== Team Members
+
+[cols="1,1,2", options="header"]
+|===
+|Name |Role |Primary Technologies
+
+|Jack
+|Java Lead
+|Java, Quarkus
+
+|John
+|Senior Associate
+|Java, Quarkus
+
+|Eva
+|Associate
+|Java, Quarkus
+|===
+
+== Areas of Responsibility
+
+[cols="2,3", options="header"]
+|===
+|Area |Primary Contact
+
+|Architecture
+|Jack
+
+|Integration Services
+|John
+
+|REST APIs
+|Eva
+|===
+
+== Collaboration
+
+The team follows an agile development process with emphasis on:
+
+* Code Reviews
+* Pair Programming
+* Knowledge Sharing
+* Continuous Integration
+* Documentation as Code
+
+TIP: Every major change is reviewed through a Pull Request before being merged.
+
+== Team Principles
+
+* Build reliable banking solutions.
+* Keep documentation up to date.
+* Share knowledge across the team.
+* Continuously improve engineering practices.
+
+NOTE: Team information is maintained together with the source code and versioned using Git.

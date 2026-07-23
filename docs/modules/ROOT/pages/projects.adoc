@@ -1,0 +1,60 @@
+= Projects
+:page-title: Projects
+:page-nav-title: Projects
+
+The Adesso Banking Team contributes to multiple banking initiatives, delivering secure and scalable enterprise solutions.
+
+== Active Projects
+
+[cols="1,2,2", options="header"]
+|===
+|Project |Description |Members
+
+|Integration Project
+|Dev, Test, Deployment
+|John, Jack, Eva
+
+|Automation Test Project
+|Dev, Test, Deployment
+|Vino, Alex
+
+|===
+
+== Common Technologies
+
+All projects are built using modern cloud-native technologies.
+
+* Java
+* Spring Boot
+* Apache Camel
+* Kafka
+* OpenShift
+* REST APIs
+* Git
+
+== Delivery Process
+
+Every project follows the same development lifecycle:
+
+. Requirement Analysis
+. Development
+. Code Review
+. Testing
+. Documentation Update
+. Deployment
+
+TIP: Documentation is updated as part of every feature or release.
+
+== Repository Structure
+
+[source,text]
+----
+Repository
+│
+├── Source Code
+├── Unit Tests
+├── Documentation
+└── CI/CD Pipeline
+----
+
+NOTE: Each project maintains its documentation alongside the source code using Git.
