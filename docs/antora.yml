@@ -1,5 +1,5 @@
-name: rbank-documentation
-title: RBank Project
+name: sbank-documentation
+title: SBank Project
 version: '1.0'
 start_page: ROOT:index.adoc
 nav:

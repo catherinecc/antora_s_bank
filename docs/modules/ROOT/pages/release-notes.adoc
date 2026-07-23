@@ -32,5 +32,5 @@ NOTE: Future releases will extend this documentation as the team and projects ev
 |===
 |Risk |Mitigation
 
-|Documentation may become outdated
+|Documentation may become outdated.
 |Update documentation as part of every Pull Request.
